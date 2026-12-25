@@ -1,0 +1,14 @@
+version: "3.9"
+services:
+  app:
+    image: fastapi-app
+    ports:
+      - "8000:8000"
+    environment:
+      GEMINI_API_KEY: "${GEMINI_API_KEY}"
+      ERP_API_KEY: "${ERP_API_KEY}"
+      ERP_API_SECRET: "${ERP_API_SECRET}"
+      API_KEY: "${API_KEY}"
+      API_KEY_NAME: "${API_KEY_NAME}"
+    env_file:
+      - .env
